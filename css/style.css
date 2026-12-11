@@ -17,6 +17,13 @@ body {
   color: var(--text-color);
 }
 
-header h1, .accent {
+header h1,
+.accent {
   color: var(--accent);
+}
+
+/* Carrousel : toutes les images à la même hauteur */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
 }
