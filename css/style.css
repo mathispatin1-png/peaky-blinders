@@ -24,6 +24,16 @@ header h1,
 
 /* Carrousel : toutes les images à la même hauteur */
 .carousel-item img {
-  height: 500px;
+  height: 700px;
   object-fit: cover;
+}
+/* Photos des personnages : même hauteur, cadrées sur le visage */
+.card-img-top {
+  height: 350px;
+  object-fit: cover;
+  object-position: top;
+}
+/* Recadrage spécifique de la photo de Tommy */
+.img-tommy {
+  object-position: center 70%;
 }
